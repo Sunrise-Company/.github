@@ -221,3 +221,8 @@
 - [Sama-Food-Website](https://github.com/Sunrise-Company/Sama-Food-Website)
 - [Sama-Food-Backend](https://github.com/Sunrise-Company/Sama-Food-Backend)
 - [Sama-Food-Dashboard](https://github.com/Sunrise-Company/Sama-Food-Dashboard)
+
+# Schools
+
+- [Schools-Backend](https://github.com/Sunrise-Company/backend.new-school-management)
+- [Schools-Dashboard](https://github.com/Sunrise-Company/Admin.schools.managemnt)
